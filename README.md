@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # TaskHub Backend
 
 Node.js/Express REST API for TaskHub. Tasks are stored in PostgreSQL.
@@ -28,3 +29,6 @@ Node.js/Express REST API for TaskHub. Tasks are stored in PostgreSQL.
 
 The health and task responses include the hostname of the API instance.
 Never commit `.env` or real credentials.
+=======
+# taskhub-backend
+>>>>>>> bd7bed0233892aad53261904b1368fb77244f680

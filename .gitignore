@@ -3,3 +3,8 @@ node_modules/
 npm-debug.log*
 .DS_Store
 coverage/
+.astro/
+.turbo/
+.nx/cache/
+.nx/workspace-data/
+.nx/migrate-runs/
